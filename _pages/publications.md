@@ -64,11 +64,11 @@ nav_order: 3
 
   <p style="margin-bottom: 0.25rem;">My publications are tagged by research area.</p>
   <ul class="pub-legend">
-    <li><abbr class="pub-tag learning" title="Quantum Statistical Learning Theory">LT</abbr> Quantum Statistical Learning Theory (learning quantum systems and testing their properties)</li>
-    <li><abbr class="pub-tag complexity" title="Quantum Complexity Theory">CT</abbr> Quantum Complexity Theory (hardness of approximation and Hamiltonian complexity)</li>
-    <li><abbr class="pub-tag manybody" title="Quantum Many-Body Physics">MB</abbr> Quantum Many-Body Physics (understanding many-particle systems through fundamental quantum principles)</li>
-    <li><abbr class="pub-tag shannon" title="Quantum Shannon Theory">ST</abbr> Quantum Shannon Theory (information measures and communication limits)</li>
-    <li><abbr class="pub-tag algorithms" title="Quantum Algorithm">QA</abbr> Quantum Algorithm (designing and analyzing methods for computational problems, including QML)</li>
+    <li><abbr class="pub-tag learning" title="Quantum Statistical Learning Theory">LT</abbr> Quantum Statistical Learning Theory</li>
+    <li><abbr class="pub-tag complexity" title="Quantum Complexity Theory">CT</abbr> Quantum Complexity Theory</li>
+    <li><abbr class="pub-tag manybody" title="Quantum Many-Body Physics">MB</abbr> Quantum Many-Body Physics</li>
+    <li><abbr class="pub-tag shannon" title="Quantum Shannon Theory">ST</abbr> Quantum Shannon Theory</li>
+    <li><abbr class="pub-tag algorithms" title="Quantum Algorithm">QA</abbr> Quantum Algorithm</li>
   </ul>
 
   <ol start="18" style="padding-left: 2em; margin-top: 0.6em; margin-bottom: 0.2em;">
