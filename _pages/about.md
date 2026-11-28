@@ -83,7 +83,7 @@ Before joining Harvard, I was a research fellow at <a href="https://en.snu.ac.kr
 
 I received my B.S. from <a href="https://www.yonsei.ac.kr/en_sc/index.do" style="text-decoration:none; font-weight:300;">Yonsei University</a> as a <a href="https://www.hyundai-cmkfoundation.org/en/main" style="text-decoration:none; font-weight:300;">Hyundai Motor CMK Scholar</a>.
 
-
+<b>Update:</b> I will be a Teaching Fellow for Harvard Physics 260A/QSE 210A with Anurag Anshu.
 
 
 <div style="
