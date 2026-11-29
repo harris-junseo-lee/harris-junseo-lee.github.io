@@ -43,10 +43,10 @@ I have had the pleasure of mentoring undergraduate students in research, an expe
     <i>Quantum Markov Chain</i> [In Progress]<br>
     </li>
 
-    <li style="margin-bottom: 1.15em;">
+    <!-- <li style="margin-bottom: 1.15em;">
     <a href="https://arulandu.com/" style="text-decoration:none;"><b>Alvan Arulandu</b></a> (Harvard, 2026–)<br>
     <i>Bosonic Learning Theory</i> [In Progress]
-    </li>
+    </li> -->
 
     <!-- <li style="margin-bottom: 1.15em;">
     <a href="https://harris-junseo-lee.github.io/" style="text-decoration:none;"><b>Jaemin Park</b></a>
