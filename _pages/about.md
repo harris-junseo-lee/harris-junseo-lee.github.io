@@ -79,9 +79,9 @@ I'm affiliated with the <a href="https://quantum.harvard.edu/" style="text-decor
 
 My research explores the computational aspects of quantum many-body physics, spanning foundational theoretical questions and applications in quantum information processing.
 
-Before joining Harvard, I was a research fellow at <a href="https://en.snu.ac.kr/" style="text-decoration:none; font-weight:300;">Seoul National University</a>, affiliated with the <a href="https://ict.snu.ac.kr/" style="text-decoration:none; font-weight:300;">Institute of Computer Technology</a> and the <a href="https://rim.math.snu.ac.kr/" style="text-decoration:none; font-weight:300;">Research Institute of Mathematics</a>, hosted by <a href="https://sites.google.com/site/kabgyunspage/k-jeongs-page?authuser=0" style="text-decoration:none; font-weight:300;">Kabgyun Jeong</a>.
+<!-- Before joining Harvard, I was a research fellow at <a href="https://en.snu.ac.kr/" style="text-decoration:none; font-weight:300;">Seoul National University</a>, affiliated with the <a href="https://ict.snu.ac.kr/" style="text-decoration:none; font-weight:300;">Institute of Computer Technology</a> and the <a href="https://rim.math.snu.ac.kr/" style="text-decoration:none; font-weight:300;">Research Institute of Mathematics</a>, hosted by <a href="https://sites.google.com/site/kabgyunspage/k-jeongs-page?authuser=0" style="text-decoration:none; font-weight:300;">Kabgyun Jeong</a>.
 
-I received my B.S. from <a href="https://www.yonsei.ac.kr/en_sc/index.do" style="text-decoration:none; font-weight:300;">Yonsei University</a> as a <a href="https://www.hyundai-cmkfoundation.org/en/main" style="text-decoration:none; font-weight:300;">Hyundai Motor CMK Scholar</a>.
+I received my B.S. from <a href="https://www.yonsei.ac.kr/en_sc/index.do" style="text-decoration:none; font-weight:300;">Yonsei University</a> as a <a href="https://www.hyundai-cmkfoundation.org/en/main" style="text-decoration:none; font-weight:300;">Hyundai Motor CMK Scholar</a>. -->
 
 <b>Update:</b> I will be a Teaching Fellow for Harvard Physics 260A/QSE 210A with Anurag Anshu in Spring 2027.
 
