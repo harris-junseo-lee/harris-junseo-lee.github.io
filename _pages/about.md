@@ -77,7 +77,7 @@ I'm a first-year PhD student at <a href="https://www.harvard.edu/" style="text-d
 
 I'm affiliated with the <a href="https://quantum.harvard.edu/" style="text-decoration:none; font-weight:300;">Harvard Quantum Initiative</a> and the <a href="https://toc.seas.harvard.edu/" style="text-decoration:none; font-weight:300;">Theory of Computation Group</a>, and serve as an <a href="https://iaifi.org/" style="text-decoration:none; font-weight:300;">NSF IAIFI Junior Investigator</a> at <a href="https://www.mit.edu/" style="text-decoration:none; font-weight:300;">MIT</a>.
 
-My research explores the computational aspects of quantum many-body physics, spanning foundational theoretical questions and applications in quantum information processing.
+My research seeks to understand the computational nature of quantum many-body systems, addressing fundamental theoretical questions and exploring their implications for quantum information processing.
 
 <!-- Before joining Harvard, I was a research fellow at <a href="https://en.snu.ac.kr/" style="text-decoration:none; font-weight:300;">Seoul National University</a>, affiliated with the <a href="https://ict.snu.ac.kr/" style="text-decoration:none; font-weight:300;">Institute of Computer Technology</a> and the <a href="https://rim.math.snu.ac.kr/" style="text-decoration:none; font-weight:300;">Research Institute of Mathematics</a>, hosted by <a href="https://sites.google.com/site/kabgyunspage/k-jeongs-page?authuser=0" style="text-decoration:none; font-weight:300;">Kabgyun Jeong</a>.
 
