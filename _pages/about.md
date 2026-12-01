@@ -142,13 +142,13 @@ I received my B.S. from <a href="https://www.yonsei.ac.kr/en_sc/index.do" style=
     <li style="margin-bottom: 1em;">
       <a href="https://arxiv.org/pdf/2603.29809"><b>Certifying and learning local quantum Hamiltonians</b></a><br>
       (<i>with</i> Andreas Bluhm, Matthias C. Caro, Francisco Escudero Gutiérrez, Aadil Oufkir, Cambyse Rouzé, Myeongjin Shin)<br>
-      TQC 2026 (Contributed talk)<br>
+      TQC 2026<br>
     </li>
 
     <li style="margin-bottom: 1em;">
       <a href="https://arxiv.org/pdf/2510.05531v1"><b>Efficient learning of bosonic Gaussian unitaries</b></a><br>
       (<i>with</i> Marco Fanizza, Vishnu Iyer, Antonio Anna Mele, Francesco Anna Mele)<br>
-      QIP 2026 (Contributed talk)<br>
+      QIP 2026<br>
     </li>
 
     <li style="margin-bottom: 0.5em;">
