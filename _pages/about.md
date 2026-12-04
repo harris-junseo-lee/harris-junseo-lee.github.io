@@ -30,6 +30,14 @@ profile:
       .subtitle-logos img {
         height: 40px; /* 살짝 줄이면 더 자연스러움 */
       }
+
+      img[src*="/assets/img/jun.jpg"] {
+      display: block;
+      width: 150px;
+      max-width: 100%;
+      height: auto;
+      margin-inline: 0 auto;
+      }
     }
     </style>
 
