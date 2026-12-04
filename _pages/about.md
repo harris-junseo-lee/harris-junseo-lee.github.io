@@ -36,8 +36,6 @@ profile:
     <div class="subtitle-logos" style="display: flex; flex-direction: column; align-items: flex-start; gap: 8px;">
     <img src="/assets/img/HQI.png"
         style="height: 52px; width: auto; object-fit: contain;">
-    <img src="/assets/img/GSAS.png"
-        style="height: 42px; width: auto; object-fit: contain;">
     <img src="/assets/img/IAIFI.png"
         style="height: 50px; width: auto; object-fit: contain;">
     </div>
