@@ -89,9 +89,7 @@ My research seeks to understand the computational nature of quantum many-body sy
 
 I received my B.S. from <a href="https://www.yonsei.ac.kr/en_sc/index.do" style="text-decoration:none; font-weight:300;">Yonsei University</a> as a <a href="https://www.hyundai-cmkfoundation.org/en/main" style="text-decoration:none; font-weight:300;">Hyundai Motor CMK Scholar</a>. -->
 
-I currently organize the <a href="https://harvard-quantum-tcs.github.io/seminar/" style="text-decoration:none; font-weight:300;">Harvard Quantum Computing Seminar</a> and welcome anyone interested in contributing to get in touch!
-
-<b>Update:</b> I will be a Teaching Fellow for Harvard Physics 260A/QSE 210A with Anurag Anshu in Spring 2027.
+<!-- <b>Update:</b> I will be a Teaching Fellow for Harvard Physics 260A/QSE 210A with Anurag Anshu in Spring 2027. -->
 
 
 <div style="
