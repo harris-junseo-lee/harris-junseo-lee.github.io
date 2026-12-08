@@ -41,7 +41,7 @@ children:
 </html>
 
 
-<h6 style="margin-bottom: 0.4em;"><b>Harvard University &amp; Massachusetts Institute of Technology (2027-):</b></h6>
+<!-- <h6 style="margin-bottom: 0.4em;"><b>Harvard University &amp; Massachusetts Institute of Technology (2027-):</b></h6>
 <ul style="margin-top: 0.1em;">
   <li>
     Teaching Fellow,
@@ -53,7 +53,7 @@ children:
     <i>Harvard Physics 260A/QSE 210A: Introduction to Quantum Information I (Graduate)</i>,
     Spring 2027
   </li>
-</ul>
+</ul> -->
 
 
 <h6 style="margin-bottom: 0.4em;"><b>QISCA Special Lecture Series (2025-2026):</b></h6>
