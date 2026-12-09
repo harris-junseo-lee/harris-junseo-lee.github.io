@@ -37,7 +37,7 @@ nav_order: 2
   <ul style="margin-top: 0.1em;">
 
     <li>
-      <b>Dec. 2026:</b> I currently organize the <a href="https://harvard-quantum-tcs.github.io/seminar/" style="text-decoration:none; font-weight:300;">Harvard Quantum Computing Seminar</a> and welcome anyone interested in contributing to get in touch!
+      <b>Dec. 2026:</b> I currently organize the <a href="https://harvard-quantum-tcs.github.io/seminar">Harvard Quantum Computing Seminar</a> and welcome anyone interested in contributing to get in touch!
     </li>
     
     <li>
