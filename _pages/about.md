@@ -115,8 +115,8 @@ I received my B.S. from <a href="https://www.yonsei.ac.kr/en_sc/index.do" style=
   📨 junseolee at fas.harvard.edu &nbsp;·&nbsp; junseole at mit.edu
   <br>
 
-  📍 60 Oxford St., Rm. 410, Cambridge, MA 02138 (Harvard) <br>
-  📍 60 Vassar St., Rm. 26-648, Cambridge, MA 02139 (MIT)
+  📍 60 Oxford St., Rm. 410  (Harvard) <br>
+  📍 60 Vassar St., Rm. 26-648 (MIT)
 
 </div>
 
