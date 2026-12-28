@@ -81,9 +81,9 @@ social: false # includes social icons at the bottom of the page
 
 I'm a PhD student at <a href="https://www.harvard.edu/" style="text-decoration:none; font-weight:300;">Harvard University</a>, where I have the privilege of being jointly advised by <a href="https://anuraganshu.seas.harvard.edu/" style="text-decoration:none; font-weight:300;">Anurag Anshu</a>, <a href="https://sitanchen.com/" style="text-decoration:none; font-weight:300;">Sitan Chen</a>, and <a href="https://www.physics.harvard.edu/people/facpages/cotler" style="text-decoration:none; font-weight:300;">Jordan Cotler</a>. I'm supported by the <a href="https://quantum.harvard.edu/" style="text-decoration:none; font-weight:300;">Harvard Quantum Initiative (HQI)</a> Graduate Fellowship and the <a href="https://www.ikef.or.kr/" style="text-decoration:none; font-weight:300;">Kwanjeong PhD Fellowship</a>.
 
-I'm affiliated with <a href="https://quantum.harvard.edu/people/junseo-lee" style="text-decoration:none; font-weight:300;">HQI</a>, the <a href="https://toc.seas.harvard.edu/" style="text-decoration:none; font-weight:300;">Theoretical Computer Science Group</a>, and the <a href="https://www.physics.harvard.edu/" style="text-decoration:none; font-weight:300;">Department of Physics</a> at Harvard, and serve as an <a href="https://iaifi.org/" style="text-decoration:none; font-weight:300;">NSF IAIFI Junior Investigator</a> at the Compton Laboratories of the <a href="https://www.mit.edu/" style="text-decoration:none; font-weight:300;">MIT</a>.
+At Harvard, I'm affiliated with <a href="https://quantum.harvard.edu/people/junseo-lee" style="text-decoration:none; font-weight:300;">HQI</a>, the <a href="https://toc.seas.harvard.edu/" style="text-decoration:none; font-weight:300;">Theoretical Computer Science Group</a>, and the <a href="https://www.physics.harvard.edu/" style="text-decoration:none; font-weight:300;">Department of Physics</a>. I’m also an <a href="https://iaifi.org/" style="text-decoration:none; font-weight:300;">NSF IAIFI Junior Investigator</a> at <a href="https://www.mit.edu/" style="text-decoration:none; font-weight:300;">MIT</a>.
 
-My research seeks to understand the computational nature of quantum many-body systems, addressing fundamental theoretical questions and exploring their implications for quantum information processing.
+My research seeks to understand the computational nature of quantum many-body systems by addressing fundamental theoretical questions and exploring their implications for quantum information processing.
 
 <!-- Before joining Harvard, I was a research fellow at <a href="https://en.snu.ac.kr/" style="text-decoration:none; font-weight:300;">Seoul National University</a>, affiliated with the <a href="https://ict.snu.ac.kr/" style="text-decoration:none; font-weight:300;">Institute of Computer Technology</a> and the <a href="https://rim.math.snu.ac.kr/" style="text-decoration:none; font-weight:300;">Research Institute of Mathematics</a>, hosted by <a href="https://sites.google.com/site/kabgyunspage/k-jeongs-page?authuser=0" style="text-decoration:none; font-weight:300;">Kabgyun Jeong</a>.
 
@@ -115,7 +115,8 @@ I received my B.S. from <a href="https://www.yonsei.ac.kr/en_sc/index.do" style=
   📨 junseolee at fas.harvard.edu &nbsp;·&nbsp; junseole at mit.edu
   <br>
 
-  📍 60 Oxford St., Rm. 410, Cambridge, MA 02138
+  📍 60 Oxford St., Rm. 410, Cambridge, MA 02138 (Harvard) <br>
+  📍 60 Vassar St., Rm. 26-648, Cambridge, MA 02139 (MIT)
 
 </div>
 
