@@ -115,8 +115,8 @@ I received my B.S. from <a href="https://www.yonsei.ac.kr/en_sc/index.do" style=
   📨 junseolee at fas.harvard.edu &nbsp;·&nbsp; junseole at mit.edu
   <br>
 
-  📍 60 Oxford St., Rm. 410  (Harvard) <br>
-  📍 60 Vassar St., Rm. 26-648 (MIT)
+  📍 60 Oxford St. 410  (Harvard Quantum Initiative) <br>
+  📍 60 Vassar St. 26-648 (MIT, IAIFI)
 
 </div>
 
